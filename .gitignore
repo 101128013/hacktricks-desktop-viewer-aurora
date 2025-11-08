@@ -1,0 +1,36 @@
+﻿# Build results
+bin/
+obj/
+*.user
+*.suo
+*.dbmdl
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+*.csproj.user
+
+# NuGet
+*.nupkg
+*.nuspec
+.nuget/
+packages/
+
+# Publish
+publish/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.cache
